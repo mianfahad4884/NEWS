@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Wire | Business & World News</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container flex-bar">
+            <div class="editions">
+                <span><strong>U.S. Edition</strong></span>
+                <span>International</span>
+                <span>Politics</span>
+            </div>
+            <div class="date-display">
+                <span id="current-date">January 2026</span> | Market Status: <span class="live-dot">●</span> LIVE
+            </div>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="logo-row">
+                <div class="logo">GLOBAL WIRE.</div>
+                <div class="header-ads">
+                    <a href="admin.html" class="subscribe-btn">ADMIN LOGIN</a>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">World</a></li>
+                    <li><a href="#">Business</a></li>
+                    <li><a href="#">Tech</a></li>
+                    <li><a href="#">Markets</a></li>
+                    <li><a href="#">Opinion</a></li>
+                    <li><a href="#">Real Estate</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="ticker-wrap">
+        <div class="container">
+            <span class="ticker-label">BREAKING:</span>
+            <div class="ticker-text">
+                MARKETS HIT RECORD HIGHS AMID TECH RALLY  ///  OIL PRICES STABILIZE AFTEROPEC MEETING  ///  NEW AI REGULATIONS PROPOSED IN EU PARLIAMENT  ///
+            </div>
+        </div>
+    </div>
+
+    <div class="container main-grid">
+        
+        <main class="news-column">
+            
+            <article class="hero-story" id="hero-slot">
+                <div class="hero-img-placeholder"></div>
+                <div class="hero-content">
+                    <span class="category-tag">Top Story</span>
+                    <h2>Waiting for Content...</h2>
+                    <p>Go to the Admin panel to upload your first headline story. It will appear here automatically.</p>
+                </div>
+            </article>
+
+            <hr class="divider">
+
+            <h3 class="section-heading">The Wire</h3>
+            <div id="latest-news-feed">
+                <div class="feed-item-skeleton">
+                    <div class="skeleton-text">Loading wire...</div>
+                </div>
+            </div>
+
+        </main>
+
+        <aside class="sidebar-column">
+            
+            <div class="widget market-widget">
+                <h4 class="widget-title">Markets</h4>
+                <div class="market-row">
+                    <span>S&P 500</span>
+                    <span class="positive">▲ 4,920.10 (+1.2%)</span>
+                </div>
+                <div class="market-row">
+                    <span>NASDAQ</span>
+                    <span class="positive">▲ 15,450.22 (+0.9%)</span>
+                </div>
+                <div class="market-row">
+                    <span>CRUDE OIL</span>
+                    <span class="negative">▼ 72.40 (-0.5%)</span>
+                </div>
+                <div class="market-row">
+                    <span>GOLD</span>
+                    <span class="positive">▲ 2,050.00 (+0.1%)</span>
+                </div>
+                <div class="market-footer">Data delayed 15 mins</div>
+            </div>
+
+            <div class="widget">
+                <h4 class="widget-title">Most Read</h4>
+                <ul class="sidebar-list">
+                    <li><a href="#">Why the tech bubble isn't bursting yet</a></li>
+                    <li><a href="#">CEO steps down amid internal investigation</a></li>
+                    <li><a href="#">Housing market cools in major cities</a></li>
+                    <li><a href="#">Opinion: The case for nuclear energy</a></li>
+                </ul>
+            </div>
+
+        </aside>
+
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Global Wire News. All rights reserved.</p>
+            <p style="font-size: 12px; color: #666;">This is a demo CMS structure.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Set the current date automatically
+        document.getElementById('current-date').textContent = new Date().toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+        
+        // This small script runs ON LOAD to fetch news from your database
+        document.addEventListener('DOMContentLoaded', () => {
+            // We call a function 'loadHomePage()' which we will write in script.js later
+            if(typeof loadHomePage === 'function') {
+                loadHomePage();
+            }
+        });
+    </script>
+</body>
+</html>

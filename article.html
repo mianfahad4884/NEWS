@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Wire | Article</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container flex-bar">
+            <div class="editions">Global Wire News Desk</div>
+            <div>
+                <a href="index.html" style="color:white; text-decoration: underline;">&larr; Return to Front Page</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="main-header" style="border-bottom: 1px solid #ddd;">
+        <div class="container">
+            <div class="logo-row" style="padding: 15px 0; border:none;">
+                <a href="index.html" class="logo" style="font-size: 2rem; text-decoration: none; color: black;">GLOBAL WIRE.</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <article class="article-container">
+            
+            <span id="art-category" class="category-tag" style="font-size: 14px; margin-bottom: 10px;">LOADING...</span>
+
+            <h1 id="art-title" class="article-headline">Loading Article...</h1>
+
+            <div style="border-top: 1px solid #ddd; border-bottom: 1px solid #ddd; padding: 10px 0; margin: 20px 0; font-size: 14px; color: #555;">
+                <strong>By Global Wire Staff</strong> <br>
+                Published: <span id="art-date">...</span>
+            </div>
+
+            <img id="art-img" class="hero-img" src="" alt="News Image" style="margin-bottom: 30px; display: none;">
+
+            <div id="art-content" class="article-body">
+                </div>
+
+        </article>
+
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Global Wire News.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // When the page loads, run the function to fetch the specific story
+        document.addEventListener('DOMContentLoaded', () => {
+            if(typeof loadSingleArticle === 'function') {
+                loadSingleArticle();
+            }
+        });
+    </script>
+</body>
+</html>
